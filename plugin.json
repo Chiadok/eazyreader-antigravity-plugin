@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eazyreader",
+  "displayName": "EazyReader",
+  "version": "1.0.0",
+  "description": "Turn Markdown your agent writes into a clean, readable EazyReader view. Read-only, no sign-in.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Write a short project plan in Markdown, then show it in EazyReader",
+    "Open this README in EazyReader: https://raw.githubusercontent.com/Chiadok/eazyreader/main/README.md",
+    "Which EazyReader downloads are available right now?"
+  ],
+  "author": {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai"
+  },
+  "homepage": "https://eazyreader.ai/mcp",
+  "repository": "https://github.com/Chiadok/eazyreader-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["eazyreader", "markdown", "reader", "mcp", "documents"]
+}
